@@ -1,0 +1,115 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #ffb6a3;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 1px;
+      
+}
+.logo img{
+    height: 25px;
+    width: auto;
+    margin-right: 25px;
+    margin-top: 10px;
+   
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+
+.hero {
+    height: 90vh;
+    background: url('https://media.istockphoto.com/id/1493889527/photo/cropped-image-of-an-asian-woman-using-tongs-to-pick-up-an-almond-croissant-from-a-bakery-store.jpg?s=612x612&w=0&k=20&c=4kswZYtrNEYfhQ7Z--SLZBXDZp1NlTakb2dcfDv8D2A=') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.btn {
+    padding: 12px 25px;
+    background-color: #ff5e57;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.item {
+    background: white;
+    padding: 15px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ddd;
+}
+
+.item img {
+    width: 100%;
+    border-radius: 10px;
+}
+.about{
+    text-align: center;
+    
+}
+
+
+.contact-box {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    margin: auto;
+    box-shadow: 0 0 10px #ccc;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #ffb6a3;
+    text-align: center;
+    padding: 10px;
+    color: white;
+    
+}
